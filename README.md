@@ -37,6 +37,14 @@ Contributing:
 3. Run app.
 4. Grant permissions, choose earbud mic, tap Record.
 
+## Standalone APK (Beta)
+Non-developers can install BudMic directly from the APK in this repository:
+
+- [releases/v0.1.0-beta/BudMic-v0.1.0-beta.apk](releases/v0.1.0-beta/BudMic-v0.1.0-beta.apk)
+- [releases/v0.1.0-beta/README.md](releases/v0.1.0-beta/README.md)
+
+Version label: `v0.1.0-beta`.
+
 ## Debug Log Tags
 Use:
 - `adb logcat -s EarbudRecorder EarbudUi AudioRouter RecorderController`

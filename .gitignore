@@ -1,0 +1,36 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+captures/
+
+# Kotlin
+.kotlin/
+
+# Signing and keys
+*.jks
+*.keystore
+keystore.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated APK/AAB outputs
+*.apk
+*.aab
+
+# Temporary bootstrap artifacts
+gradle-*.zip
+gradle-*/
+
+# VS Code workspace cache (if opened as folder)
+.vscode/
